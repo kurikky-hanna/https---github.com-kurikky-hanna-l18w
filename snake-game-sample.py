@@ -134,5 +134,4 @@ def draw():
         pyxel.text(50,50,"GAMEOVER⚠️",5)
 # ゲーム開始
 pyxel.init(W, H, title="Snake Sample")
-pyxel.load("mypng.pyxres")
 pyxel.run(update, draw)
