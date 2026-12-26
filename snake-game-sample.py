@@ -116,7 +116,7 @@ def update():
 
 
 def draw():
-    pyxel.cls(0)
+
     # エサの描画
     fx, fy = food
     pyxel.rect(fx * CELL, fy * CELL, CELL, CELL, 8)
