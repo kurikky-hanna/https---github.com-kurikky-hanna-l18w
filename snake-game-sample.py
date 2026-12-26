@@ -1,7 +1,7 @@
 import pyxel
 import time
 import random
-pyxel.load("mypng.pyxres")
+
 # 画面サイズ
 W = 160
 H = 120
@@ -134,4 +134,5 @@ def draw():
         pyxel.text(50,50,"GAMEOVER⚠️",5)
 # ゲーム開始
 pyxel.init(W, H, title="Snake Sample")
+pyxel.load("mypng.pyxres")
 pyxel.run(update, draw)
